@@ -78160,5 +78160,12 @@
   "approx": false,
   "matched_query": "長野県佐久市春日２６８２‐３",
   "matched_title": "長野県佐久市春日２６８２番地"
+ },
+ "長野県茅野市金沢字南大久保３４１０‐１": {
+  "lat": 35.945667,
+  "lon": 138.179459,
+  "approx": true,
+  "matched_query": "長野県茅野市金沢字南大久保３４１０‐１",
+  "matched_title": "長野県茅野市金沢"
  }
 }
