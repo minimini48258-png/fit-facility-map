@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-11-01T21:47:46.569489+00:00",
+ "updated_at": "2026-12-02T14:56:08.586226+00:00",
  "source": "https://www.fit-portal.go.jp/publicinfo",
  "prefecture": "長野県",
- "total_facilities": 11896,
- "geocoded_facilities": 11881,
+ "total_facilities": 11895,
+ "geocoded_facilities": 11880,
  "geocode_failed": 15,
- "location_precise": 3650,
- "location_approx": 8231
+ "location_precise": 3651,
+ "location_approx": 8229
 }
